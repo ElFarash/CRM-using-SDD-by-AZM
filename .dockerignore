@@ -1,0 +1,16 @@
+.git
+.env
+.env.*
+**/node_modules
+**/__pycache__
+**/*.pyc
+**/.venv
+**/dist
+**/build
+**/.pytest_cache
+**/.ruff_cache
+specs/
+.specify/
+.claude/
+*.log
+.DS_Store
